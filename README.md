@@ -265,7 +265,7 @@ const registrationMachine = machineMacro(taskMap);
       <h3>Top Contributors</h3>
       <ul>
         <li><a href="https://github.com/doriansmiley">@doriansmiley</a> (Dorian Smiley) - Creator of core engine</li>
-        <li><a href="https://github.com/anand-testcompare">@anand-testcompare</a> (Anand Pant) - Revamped UI/UX and expanded use cases</li>
+        <li><a href="https://github.com/anandpant">@anandpant</a> (Anand Pant) - Revamped UI/UX and expanded use cases</li>
       </ul>
       <p>We welcome contributions! Please see our <a href="CONTRIBUTING.md">Contributing Guide</a> for details.</p>
     </td>
